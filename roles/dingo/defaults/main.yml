@@ -3,7 +3,7 @@
 dingo_install_method: 'docker'
 
 # Dingo version
-dingo_version: '0.94.2'
+dingo_version: '0.95.0'
 
 # Cardano network
 dingo_network: mainnet
